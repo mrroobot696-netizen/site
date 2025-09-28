@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+body{
+    font-family: "Bebas Neue", sans-serif;
+}
+p{
+    font-size: 20px;
+   color: rgb(92, 92, 184);
+   font-style: italic;
+   font-weight: 800;
+   text-decoration: underline;
+   text-align: center;}
+   img{
+    width: 300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+   }
+   h1 {
+  display: grid; 
+  place-items: center; 
+  height: 75px; 
+  font-size: 25px;
+}
+body {
+  background-color: rgb(205, 191, 191);}
+   
